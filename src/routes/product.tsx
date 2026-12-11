@@ -8,13 +8,13 @@ export const Route = createFileRoute("/product")({
       {
         name: "description",
         content:
-          "Explore Tervoiq's API registry, request records, performance metrics and operational reporting capabilities.",
+          "Discover Tervoiq core: a shared workspace for API services, performance signals, incident follow-up and operational reporting.",
       },
-      { property: "og:title", content: "Tervoiq Product: API Performance Intelligence" },
+      { property: "og:title", content: "Tervoiq core: API Operations and Performance Intelligence" },
       {
         property: "og:description",
         content:
-          "A deeper perspective on API management, performance records and operational visibility.",
+          "Organize API services, review performance signals, follow incidents and turn operational history into clearer decisions.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
