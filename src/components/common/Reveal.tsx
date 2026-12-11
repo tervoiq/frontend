@@ -1,7 +1,9 @@
 import { motion } from "framer-motion";
 import type { ReactNode } from "react";
 
-export function Reveal({ children, delay = 0, className, y = 28 }: { children: ReactNode; delay?: number; className?: string; y?: number }) {
+export function Reveal({ children, delay = 0, className, y = 28, animate = true }: { children: ReactNode; delay?: number; className?: string; y?: number; animate?: boolean }) {
+  if (!animate) return <div className={className}>{children}</div>;
+
   return (
     <motion.div
       className={className}
