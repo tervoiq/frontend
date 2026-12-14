@@ -1,12 +1,12 @@
 import { Reveal } from "./Reveal";
 import { Dashes } from "./Ornaments";
 
-type Props = { eyebrow: string; title: string; description?: string; align?: "left" | "center"; tone?: "light" | "dark" };
+type Props = { eyebrow: string; title: string; description?: string; align?: "left" | "center"; tone?: "light" | "dark"; animate?: boolean };
 
-export function SectionHeading({ eyebrow, title, description, align = "left", tone = "light" }: Props) {
+export function SectionHeading({ eyebrow, title, description, align = "left", tone = "light", animate = true }: Props) {
   const center = align === "center";
   return (
-    <Reveal className={`max-w-3xl ${center ? "mx-auto text-center" : ""}`}>
+    <Reveal animate={animate} className={`max-w-3xl ${center ? "mx-auto text-center" : ""}`}>
       <p className={`flex items-center gap-3 font-mono text-xs uppercase tracking-[0.2em] ${center ? "justify-center" : ""} ${tone === "light" ? "text-primary" : "text-accent"}`}>
         <Dashes /> {eyebrow}
       </p>
